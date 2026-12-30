@@ -2,11 +2,13 @@
 
 # Ad Campaign Assistant
 
+**Retired prototype** · Retained for reference. Use the local setup below to explore the interface.
+
 **Plan smarter creative tests. Make clearer sense of campaign data.**
 
 A lightweight AI-assisted marketing prototype for campaign ideation and structured review of campaign screenshots or performance notes.
 
-[Overview](#about-the-project) · [Problem](#problem-it-addresses) · [Features](#key-features) · [Tech stack](#technology-stack) · [Screenshots](#screenshots) · [Live demo](#live-demo)
+[Overview](#about-the-project) · [Problem](#problem-it-addresses) · [Features](#key-features) · [Tech stack](#technology-stack) · [Screenshots](#screenshots)
 
 </div>
 
@@ -54,17 +56,11 @@ The interface is contained in a single `index.html` file.
 
 ### Campaign Planner
 
-![Campaign planner interface](screenshots/campaign-planner.svg)
+![Campaign planner interface](screenshot/campaign-planner.svg.png)
 
 ### Campaign Data Review
 
-![Campaign data review interface](screenshots/data-review.svg)
-
-## Live Demo
-
-[Open Ad Campaign Assistant](https://jfuix.github.io/adcampaign-assistant/)
-
-The static page can load independently, but AI generation requires the external Claude integration to be available in the hosting environment. Availability may differ between environments and visitors.
+![Campaign data review interface](screenshot/data-review.svg.png)
 
 ## Run Locally
 
